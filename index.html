@@ -33,74 +33,79 @@
 <body>
 
 <h1>Política de Privacidad de Libreta del Coro</h1>
-<p class="updated">Última actualización: 1 de agosto de 2026</p>
 
-<p>Libreta del Coro es una aplicación para gestionar partituras en PDF: importarlas,
-organizarlas en colecciones, verlas en un atril y anotarlas a mano. Esta política explica
-qué datos maneja la app y qué hace (y qué no hace) con ellos.</p>
+<p class="updated">Última actualización: 20 de diciembre de 2026</p>
+
+<p>Libreta del Coro es una aplicación para gestionar partituras en PDF: importarlas, organizarlas en colecciones, verlas en un atril y anotarlas a mano. Esta política explica qué datos maneja la app y qué hace (y qué no hace) con ellos.</p>
 
 <h2>Resumen</h2>
-<p>Libreta del Coro guarda toda tu biblioteca —partituras, anotaciones, notas de audio,
-metadatos— únicamente en el almacenamiento privado de tu propio dispositivo. La app no
-tiene servidor propio, no requiere registro ni cuenta, y no comparte tus datos con nadie.</p>
+
+<p>Libreta del Coro guarda toda tu biblioteca —partituras, anotaciones, notas de audio, metadatos— únicamente en el almacenamiento privado de tu propio dispositivo. La app no tiene servidor propio, no requiere registro ni cuenta, y no comparte tus datos con nadie.</p>
 
 <h2>Qué datos gestiona la app y dónde quedan</h2>
 
 <h3>Partituras y metadatos</h3>
-<p>Al importar un PDF, la app lo copia a su almacenamiento privado interno (no accesible
-por otras apps) y guarda los metadatos que tú introduces (compositor, arreglista,
-categoría, etiquetas, notas). Todo permanece en tu dispositivo; nada se envía a ningún
-servidor.</p>
+
+<p>Al importar un PDF, la app lo copia a su almacenamiento privado interno (no accesible por otras apps) y guarda los metadatos que tú introduces (compositor, arreglista, categoría, etiquetas, notas). Todo permanece en tu dispositivo; nada se envía a ningún servidor.</p>
 
 <h3>Anotaciones</h3>
-<p>Los trazos que dibujas sobre una partitura (lápiz, marcador, marcas corales) se guardan
-también en el almacenamiento privado del dispositivo, junto con la partitura a la que
-pertenecen.</p>
+
+<p>Los trazos que dibujas sobre una partitura (lápiz, marcador, marcas corales) se guardan también en el almacenamiento privado del dispositivo, junto con la partitura a la que pertenecen.</p>
 
 <h3>Notas de audio</h3>
-<p>Si grabas una nota de audio para una partitura, se guarda igual en el almacenamiento
-privado del dispositivo. La app usa el permiso de micrófono (<code>RECORD_AUDIO</code>)
-únicamente mientras estás grabando esa nota; el audio nunca se transmite, se sube ni se
-comparte con terceros — solo tú puedes reproducirlo o borrarlo desde la propia app.</p>
+
+<p>Si grabas una nota de audio para una partitura, se guarda igual en el almacenamiento privado del dispositivo. La app usa el permiso de micrófono (<code>RECORD_AUDIO</code>) únicamente mientras estás grabando esa nota; el audio nunca se transmite, se sube ni se comparte con terceros — solo tú puedes reproducirlo o borrarlo desde la propia app.</p>
 
 <h3>Copia de seguridad / exportación</h3>
-<p>La función de exportar tu biblioteca crea un archivo <code>.zip</code> que tú eliges
-dónde guardar, a través del selector de archivos del sistema. La app no sube ese archivo a
-ningún sitio por su cuenta: sale de la app únicamente cuando tú decides guardarlo o
-compartirlo donde quieras.</p>
 
-<h3>Compra Premium</h3>
-<p>La versión Premium se gestiona a través de Google Play Billing. La app nunca recibe ni
-almacena datos de tu tarjeta ni de tu método de pago — eso lo procesa Google directamente,
-bajo su propia política de privacidad. Lo único que la app conserva es si tu cuenta de Play
-tiene o no la compra activa, para desbloquear las funciones correspondientes.</p>
+<p>La función de exportar tu biblioteca crea un archivo <code>.zip</code> que tú eliges dónde guardar, a través del selector de archivos del sistema. La app no sube ese archivo a ningún sitio por su cuenta: sale de la app únicamente cuando tú decides guardarlo o compartirlo donde quieras.</p>
+
+<h3>Dirigir y seguir al coro (Bluetooth)</h3>
+
+<p>El director puede transmitir a los cantantes que estén cerca qué partitura se va a cantar, y cada cantante puede seguirle escribiendo un código de 6 letras. Esto funciona con el Bluetooth del dispositivo, sin internet y sin pasar por ningún servidor:</p>
+
+<ul>
+  <li>Mientras diriges, la app emite por Bluetooth el <strong>título de la partitura</strong> elegida, el <strong>código del coro</strong>, un número de orden y un fragmento de la huella (SHA-256) del PDF, que sirve para encontrar la misma partitura en la biblioteca de quien la recibe. No se envía el PDF, ni tus anotaciones, ni ningún otro dato.</li>
+  <li>Mientras sigues a un coro, la app escucha esas emisiones con su código y las vuelve a emitir para que lleguen más lejos. Lo recibido se busca solo en tu propia biblioteca.</li>
+  <li>La emisión no lleva tu nombre, tu cuenta ni el nombre de tu dispositivo, y la app no conecta con ningún otro dispositivo: solo emite y escucha. Cualquier dispositivo cercano con Bluetooth puede captar lo que se emite, así que no transmitas títulos que no quieras que se vean.</li>
+  <li>Solo ocurre con la app abierta y cuando tú pulsas «Dirigir el coro» o «Seguir»; se para al pulsar «Dejar de dirigir» o «Dejar de seguir», y se pausa al salir de la app (vuelve al abrirla otra vez).</li>
+  <li>La app recuerda en tu dispositivo tu código de director y el último código que seguiste, para no tener que escribirlos otra vez. Nada de esto sale del dispositivo salvo el propio código en la emisión.</li>
+</ul>
+
+<h3>Donaciones</h3>
+
+<p>La app es gratuita y completa. Las donaciones voluntarias se pagan a través de Google Play Billing: la app nunca recibe ni almacena datos de tu tarjeta ni de tu método de pago — eso lo procesa Google directamente, bajo su propia política de privacidad. Donar no desbloquea nada y la app no guarda quién ha donado.</p>
 
 <h2>Permisos que pide la app</h2>
+
 <ul>
   <li><strong>Micrófono</strong>: solo para grabar notas de audio, como se describe arriba.</li>
-  <li><strong>Selector de documentos del sistema</strong>: solo en el instante de elegir
-    qué PDF importar; la app no tiene acceso permanente a tu almacenamiento ni a otros
-    archivos.</li>
+  <li><strong>Dispositivos cercanos</strong> (Bluetooth): solo para dirigir o seguir al coro, como se describe arriba, y solo se pide la primera vez que usas esa función. La app declara a Android que no usa el Bluetooth para saber dónde estás.</li>
+  <li><strong>Ubicación, solo en Android 11 o anterior</strong>: en esas versiones Android exige el permiso de ubicación para cualquier búsqueda por Bluetooth. La app lo pide únicamente para dirigir o seguir al coro y <strong>no lee ni guarda tu ubicación</strong>. En Android 12 y posteriores no se pide.</li>
+  <li><strong>Selector de documentos del sistema</strong>: solo en el instante de elegir qué PDF importar; la app no tiene acceso permanente a tu almacenamiento ni a otros archivos.</li>
 </ul>
-<p>La app no pide permiso de ubicación, contactos, ni acceso general al almacenamiento.</p>
+
+<p>La app no pide permiso de contactos ni acceso general al almacenamiento, y no accede a tu ubicación.</p>
 
 <h2>Qué NO hace la app</h2>
+
 <ul>
   <li>No muestra anuncios.</li>
   <li>No usa herramientas de analítica ni seguimiento de terceros.</li>
-  <li>No comparte, vende ni transmite tus datos a nadie.</li>
+  <li>No vende ni comparte tus datos, y no los envía a ningún servidor. Lo único que sale del dispositivo es lo que se emite por Bluetooth al dirigir o seguir al coro, descrito arriba.</li>
   <li>No requiere crear una cuenta ni iniciar sesión.</li>
 </ul>
 
 <h2>Menores de edad</h2>
-<p>Libreta del Coro no está dirigida específicamente a menores de edad y no recopila
-intencionadamente datos de menores de 13 años.</p>
+
+<p>Libreta del Coro no está dirigida específicamente a menores de edad y no recopila intencionadamente datos de menores de 13 años.</p>
 
 <h2>Cambios en esta política</h2>
-<p>Si esta política cambia, se actualizará la fecha de "Última actualización" al principio
-de este documento.</p>
+
+<p>Si esta política cambia, se actualizará la fecha de "Última actualización" al principio de este documento.</p>
 
 <h2>Contacto</h2>
+
 <p>Para cualquier consulta sobre privacidad: <strong>dev@fagoada.es</strong></p>
 
 <footer>Fagoada — desarrollador de Libreta del Coro</footer>
